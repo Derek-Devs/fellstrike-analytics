@@ -1056,7 +1056,7 @@ simulated.
 | 6. Lightdash | Four dashboards, as code. The parity check matches MetricFlow on every metric |
 | 7. Agent | The MCP server works in Claude Code, and the eval reports a score out of 20 with each miss explained |
 | 8. Experiment | `docs/experiment-endless-opening.md` is written before launch, the flag and readout are built, and real and simulated are read apart |
-| 9. Write-up | README with diagram, setup and screenshots, `docs/walkthrough.md`, 10 interview questions, the case study draft |
+| 9. Write-up | README with diagram, setup and screenshots, `docs/walkthrough.md`, `docs/design-decisions.md`, the case study draft |
 
 ## 17. Risks and limits
 

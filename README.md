@@ -63,7 +63,7 @@ assumptions, not real people.
 
 - [docs/walkthrough.md](docs/walkthrough.md): the project in the order the data moves, file by file, with the
   decisions and what went wrong.
-- [docs/interview-questions.md](docs/interview-questions.md): ten questions this project answers.
+- [docs/design-decisions.md](docs/design-decisions.md): ten questions about how it works and why.
 - [docs/case-study.md](docs/case-study.md): the short version.
 - [The design](docs/analytics-design.md) and [the experiment's plan](docs/experiment-endless-opening.md): every
   decision as it was made.
@@ -84,7 +84,7 @@ The rest of this file says how to run it.
 | `dbt/` | The dbt project: staging, intermediate and mart models, their tests and docs, and the MetricFlow semantic models and metrics in each mart's YAML |
 | `lightdash/` | The Lightdash charts, dashboards and space as files, the Lightdash CLI's Dockerfile, MinIO's start-up script and Lightdash's read-only warehouse login |
 | `agent/` | The agent's MCP server (`server.py`), its rules (`instructions.md`) and its 20-question eval (`eval/`) |
-| `docs/` | The walkthrough, the interview questions, the case study and the dashboards' screenshots |
+| `docs/` | The walkthrough, the design decisions, the case study and the dashboards' screenshots |
 | `checks/` | Scripts that compare numbers across tools (MetricFlow against plain SQL, Lightdash against MetricFlow) and check the charts before they go up |
 
 The tracker, the endpoint and the simulator are part of the game's code, which is private. The walkthrough
