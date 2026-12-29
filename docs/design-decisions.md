@@ -1,7 +1,6 @@
-# Ten interview questions
+# Ten design decisions
 
-Questions an analytics engineering or semantic layer interview might ask, answered from this project. Each answer
-points at the code that backs it.
+Ten questions about how this project works and why it was built this way. Each answer points at the code that backs it.
 
 ## 1. How do you turn a stream of events into sessions?
 
